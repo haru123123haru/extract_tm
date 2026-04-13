@@ -5,7 +5,7 @@ from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter, column_index_from_string
 
 # ========= 設定 =========
-TEMPLATE_PATH = r"C:\Users\june2\Desktop\研究関連\Tm Analyzer-SHIMADZU.xlsx"
+TEMPLATE_PATH = Your-template-path
 SHEET_NAME = None   # 例: "TmGraph" に固定する場合は文字列指定
 START_ROW = 2
 END_ROW = 82        # ← 吸光度を入れる範囲は2〜82行目
